@@ -4,6 +4,12 @@
   "home_page_url": "https://tapas.io/series/MrLovenstein/info",
   "items": [
     {
+      "id": "not-cool",
+      "url": "https://tinyview.com/mrlovenstein/2026/11/30/not-cool",
+      "title": "Not Cool",
+      "content_html": ""
+    },
+    {
       "id": "maybe-next-time",
       "url": "https://tinyview.com/mrlovenstein/2026/11/26/maybe-next-time",
       "title": "Maybe Next Time",
@@ -25,12 +31,6 @@
       "id": "hungry-boy",
       "url": "https://tinyview.com/mrlovenstein/2026/11/16/hungry-boy",
       "title": "Hungry Boy",
-      "content_html": ""
-    },
-    {
-      "id": "end-game",
-      "url": "https://tinyview.com/mrlovenstein/2026/11/12/end-game",
-      "title": "End Game",
       "content_html": ""
     }
   ]

@@ -4,6 +4,12 @@
   "home_page_url": "https://tapas.io/series/MrLovenstein/info",
   "items": [
     {
+      "id": "towerful",
+      "url": "https://tinyview.com/mrlovenstein/2026/12/02/towerful",
+      "title": "Towerful",
+      "content_html": ""
+    },
+    {
       "id": "not-cool",
       "url": "https://tinyview.com/mrlovenstein/2026/11/30/not-cool",
       "title": "Not Cool",
@@ -25,12 +31,6 @@
       "id": "the-eucharitz",
       "url": "https://tinyview.com/mrlovenstein/2026/11/19/the-eucharitz",
       "title": "The Eucharitz",
-      "content_html": ""
-    },
-    {
-      "id": "hungry-boy",
-      "url": "https://tinyview.com/mrlovenstein/2026/11/16/hungry-boy",
-      "title": "Hungry Boy",
       "content_html": ""
     }
   ]

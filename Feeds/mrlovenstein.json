@@ -4,6 +4,12 @@
   "home_page_url": "https://tapas.io/series/MrLovenstein/info",
   "items": [
     {
+      "id": "star-turn",
+      "url": "https://tinyview.com/mrlovenstein/2026/12/07/star-turn",
+      "title": "Star Turn",
+      "content_html": ""
+    },
+    {
       "id": "towerful",
       "url": "https://tinyview.com/mrlovenstein/2026/12/02/towerful",
       "title": "Towerful",
@@ -25,12 +31,6 @@
       "id": "long-i-stood-there",
       "url": "https://tinyview.com/mrlovenstein/2026/11/23/long-i-stood-there",
       "title": "Long I Stood There",
-      "content_html": ""
-    },
-    {
-      "id": "the-eucharitz",
-      "url": "https://tinyview.com/mrlovenstein/2026/11/19/the-eucharitz",
-      "title": "The Eucharitz",
       "content_html": ""
     }
   ]

@@ -4,6 +4,12 @@
   "home_page_url": "https://tapas.io/series/MrLovenstein/info",
   "items": [
     {
+      "id": "awkward-situation",
+      "url": "https://tinyview.com/mrlovenstein/2026/12/10/awkward-situation",
+      "title": "Awkward Situation",
+      "content_html": ""
+    },
+    {
       "id": "star-turn",
       "url": "https://tinyview.com/mrlovenstein/2026/12/07/star-turn",
       "title": "Star Turn",
@@ -25,12 +31,6 @@
       "id": "maybe-next-time",
       "url": "https://tinyview.com/mrlovenstein/2026/11/26/maybe-next-time",
       "title": "Maybe Next Time",
-      "content_html": ""
-    },
-    {
-      "id": "long-i-stood-there",
-      "url": "https://tinyview.com/mrlovenstein/2026/11/23/long-i-stood-there",
-      "title": "Long I Stood There",
       "content_html": ""
     }
   ]

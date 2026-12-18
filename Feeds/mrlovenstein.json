@@ -4,6 +4,12 @@
   "home_page_url": "https://tapas.io/series/MrLovenstein/info",
   "items": [
     {
+      "id": "unfinished-business",
+      "url": "https://tinyview.com/mrlovenstein/2026/12/17/unfinished-business",
+      "title": "Unfinished Business",
+      "content_html": ""
+    },
+    {
       "id": "duped",
       "url": "https://tinyview.com/mrlovenstein/2026/12/14/duped",
       "title": "Duped",
@@ -25,12 +31,6 @@
       "id": "towerful",
       "url": "https://tinyview.com/mrlovenstein/2026/12/02/towerful",
       "title": "Towerful",
-      "content_html": ""
-    },
-    {
-      "id": "not-cool",
-      "url": "https://tinyview.com/mrlovenstein/2026/11/30/not-cool",
-      "title": "Not Cool",
       "content_html": ""
     }
   ]

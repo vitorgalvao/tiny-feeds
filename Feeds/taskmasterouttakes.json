@@ -2,12 +2,5 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "Taskmaster Outtakes",
   "home_page_url": "https://www.youtube.com/@Taskmaster/shorts",
-  "items": [
-    {
-      "id": "https://www.youtube.com/watch?v=pVWHcGCfu5Q",
-      "url": "https://www.youtube.com/watch?v=pVWHcGCfu5Q",
-      "title": "It's genuinely what he lives for. #outtake #taskmaster",
-      "content_html": "<img src=\"https://i.ytimg.com/vi/pVWHcGCfu5Q/hqdefault.jpg\" />"
-    }
-  ]
+  "items": []
 }
